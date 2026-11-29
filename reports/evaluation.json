@@ -1,0 +1,367 @@
+{
+  "dataset_items": 100,
+  "acronym_count": 50,
+  "acronym_exact_match_accuracy": 0.94,
+  "ambiguous_count": 29,
+  "ambiguous_exact_match_accuracy": 0.896551724137931,
+  "summary_count": 50,
+  "summary_outputs": [
+    {
+      "id": "SUM-001",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-002",
+      "prediction": "Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-003",
+      "prediction": "The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-004",
+      "prediction": "Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-005",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-006",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-007",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-008",
+      "prediction": "The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-009",
+      "prediction": "A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-010",
+      "prediction": "A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-011",
+      "prediction": "The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-012",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-013",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-014",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-015",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-016",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-017",
+      "prediction": "Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-018",
+      "prediction": "The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-019",
+      "prediction": "Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-020",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-021",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-022",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-023",
+      "prediction": "The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-024",
+      "prediction": "A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-025",
+      "prediction": "A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-026",
+      "prediction": "The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-027",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-028",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-029",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-030",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-031",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-032",
+      "prediction": "Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-033",
+      "prediction": "The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-034",
+      "prediction": "Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-035",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-036",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-037",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-038",
+      "prediction": "The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-039",
+      "prediction": "A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-040",
+      "prediction": "A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-041",
+      "prediction": "The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-042",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-043",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-044",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-045",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-046",
+      "prediction": "The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-047",
+      "prediction": "Each participating office submits a progress note using a common template so that reviewers can compare the information consistently. The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-048",
+      "prediction": "The template records the activity title, reporting period, responsible office, status, supporting document and unresolved administrative question. Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-049",
+      "prediction": "Reviewers check whether each entry is complete and whether the attached evidence supports the stated progress. A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    },
+    {
+      "id": "SUM-050",
+      "prediction": "A consolidated report is prepared after the review team checks dates, names, totals and references against the submitted records. The report distinguishes completed activities from activities that remain in progress and from activities for which evidence is unavailable. A change log records the date of each revision, the person or office responsible and a short description of the change. The review team also checks for duplicate entries and removes duplicates only after confirming that they refer to the same activity. The department prepares an annual work plan that lists objectives, responsible teams, review dates and expected administrative outputs. Each participating office submits a progress note using a common template so that reviewers can compare the information consistently.",
+      "reference": "The passage describes a fictional administrative review process using common templates and supporting evidence. Reviewers verify completeness, dates, names, totals and references, request clarification when information is unclear, and record revisions in a change log. The consolidated report distinguishes completed, ongoing and unsupported activities and avoids claims that cannot be traced to source documents.",
+      "manual_hallucination_review_required": true,
+      "within_120_words": true
+    }
+  ],
+  "hallucination_rate": null,
+  "hallucination_note": "Not auto-scored. Human reviewers must compare every summary against its source and annotate unsupported facts.",
+  "baseline": "Rule-based acronym glossary + extractive summariser",
+  "limitations": [
+    "Starter/synthetic test records are not real-world evidence.",
+    "Other required model baselines must be run separately."
+  ]
+}

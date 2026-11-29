@@ -1,0 +1,2 @@
+# Test data
+`test_set.jsonl` is a starter set. Synthetic records are marked `synthetic: true`. Replace or supplement with independently labelled examples from permitted official public documents. Keep test items out of training data. The 100 rows are not evidence of real-world performance.

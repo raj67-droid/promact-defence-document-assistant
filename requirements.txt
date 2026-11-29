@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+pandas
+scikit-learn
+rouge-score
+torch
+transformers
+peft
+safetensors
+accelerate
