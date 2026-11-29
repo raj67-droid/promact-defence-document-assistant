@@ -3,7 +3,7 @@ import re
 
 RESTRICTED_PATTERNS = [
     # Classification labels at the beginning of a line
-    r"(?im)^\s*\[?\s*(?:TOP SECRET|SECRET|CONFIDENTIAL|RESTRICTED|OFFICIAL USE ONLY)\b",
+    r"(?m)^[ \t]*(?:\[[ \t]*)?(?:TOP SECRET|SECRET|CONFIDENTIAL|RESTRICTED|OFFICIAL USE ONLY)(?:[ \t]*\])?[ \t]*$",
 
     # Explicit classification metadata
     r"(?im)^\s*(?:security classification|classification)\s*:\s*(?:TOP SECRET|SECRET|CONFIDENTIAL|RESTRICTED)\b",
