@@ -97,3 +97,12 @@ https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf
 A 50-passage summarisation comparison was run on a Tesla T4 using the fine-tuned Qwen2.5-0.5B LoRA model, untrained Qwen2.5-0.5B, untrained Qwen2.5-7B-Instruct in 4-bit NF4, and a lead-sentence extractive baseline. Results are stored under `evaluation/`.
 
 **Important:** The 50 reference summaries are unverified extractive drafts. ROUGE values are preliminary lexical-overlap measurements, not validated factuality or real-world quality scores. The 100-item starter test set is synthetic. See `reports/Final_Project_Report.md` and `model_card.md` for details and limitations.
+
+
+## Published model adapter
+
+The trained LoRA adapter and model card are publicly available on Hugging Face:
+
+https://huggingface.co/rajd007/promact-defence-document-assistant
+
+The adapter requires the `Qwen/Qwen2.5-0.5B-Instruct` base model for inference.
